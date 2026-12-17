@@ -1,0 +1,2 @@
+date,model,last_block,augment,tta,epochs,lr,old_layers_lr,val_accuracy,val_accuracy_app,minutes,note
+2026-12-16 16:45,mobilenet_v3_small,False,False,True,15,0.001,0.0001,0.71,0.7,1.0,baseline
